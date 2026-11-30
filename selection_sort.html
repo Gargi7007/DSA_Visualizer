@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selection Sort Visualizer | DSA Visualizer</title>
+
+    <!-- Shared homepage stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Selection Sort page stylesheet -->
+    <link rel="stylesheet" href="selection_sort.css">
+</head>
+
+<body class="selection-page">
+
+    <header class="selection-header">
+        <nav class="selection-navbar">
+            <a href="index.html" class="selection-logo">DSA Visualizer</a>
+            <a href="index.html" class="selection-back-link">← Back to Home</a>
+        </nav>
+    </header>
+
+    <main class="selection-main">
+
+        <!-- Page introduction -->
+        <section class="selection-intro">
+            <span class="selection-tag">SORTING ALGORITHM</span>
+            <h1>Selection Sort Visualizer</h1>
+            <p>
+                Understand how Selection Sort works by finding the smallest
+                element in the unsorted part of an array and placing it in
+                its correct position.
+            </p>
+        </section>
+
+        <!-- Algorithm explanation -->
+        <section class="selection-info">
+            <h2>How does Selection Sort work?</h2>
+            <p>
+                Selection Sort divides an array into two parts: a sorted part
+                and an unsorted part. In every pass, it finds the smallest
+                element in the unsorted part and swaps it with the first
+                element of that part.
+            </p>
+            <p>
+                This process continues until the entire array is sorted.
+            </p>
+        </section>
+
+        <!-- Input section -->
+        <section class="selection-panel">
+            <div class="selection-section-heading">
+                <h2>Customize Your Array</h2>
+                <p>Enter numbers separated by commas.</p>
+            </div>
+
+            <div class="selection-input-row">
+                <input
+                    type="text"
+                    id="selection-array-input"
+                    value="64, 25, 12, 22, 11"
+                    placeholder="Example: 64, 25, 12, 22, 11"
+                    aria-label="Enter array numbers"
+                >
+
+                <button id="selection-generate-btn" class="selection-primary-btn">
+                    Generate Array
+                </button>
+
+                <button id="selection-random-btn" class="selection-secondary-btn">
+                    Random Array
+                </button>
+            </div>
+
+            <p id="selection-error" class="selection-error" role="alert"></p>
+        </section>
+
+        <!-- Visualization section -->
+        <section class="selection-panel">
+            <div class="selection-section-heading">
+                <h2>Array Visualization</h2>
+                <p>Watch the minimum element being selected in each pass.</p>
+            </div>
+
+            <div class="selection-legend">
+                <span><i class="legend-box legend-minimum"></i> Current Minimum</span>
+                <span><i class="legend-box legend-comparing"></i> Comparing</span>
+                <span><i class="legend-box legend-sorted"></i> Sorted</span>
+            </div>
+
+            <div id="selection-array-container" class="selection-array-container">
+                <!-- JavaScript creates the bars here -->
+            </div>
+
+            <p id="selection-status" class="selection-status" aria-live="polite">
+                Ready to sort. Press Play or Next Step.
+            </p>
+
+            <div class="selection-controls">
+                <button id="selection-play-btn" class="selection-primary-btn">
+                    ▶ Play
+                </button>
+
+                <button id="selection-pause-btn" class="selection-secondary-btn">
+                    ❚❚ Pause
+                </button>
+
+                <button id="selection-step-btn" class="selection-secondary-btn">
+                    Next Step →
+                </button>
+
+                <button id="selection-reset-btn" class="selection-reset-btn">
+                    ↺ Reset
+                </button>
+            </div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="selection-stats">
+            <div class="selection-stat-card">
+                <span class="selection-stat-number" id="selection-pass-count">0</span>
+                <span class="selection-stat-label">Current Pass</span>
+            </div>
+
+            <div class="selection-stat-card">
+                <span class="selection-stat-number" id="selection-comparison-count">0</span>
+                <span class="selection-stat-label">Comparisons</span>
+            </div>
+
+            <div class="selection-stat-card">
+                <span class="selection-stat-number" id="selection-swap-count">0</span>
+                <span class="selection-stat-label">Swaps</span>
+            </div>
+        </section>
+
+        <!-- Final sorted array -->
+        <section class="selection-panel">
+            <div class="selection-section-heading">
+                <h2>Final Sorted Array</h2>
+                <p>The result will appear here after sorting is complete.</p>
+            </div>
+
+            <div id="selection-sorted-array" class="selection-sorted-array">
+                Not sorted yet
+            </div>
+        </section>
+
+        <!-- Complexity information -->
+        <section class="selection-complexity">
+            <h2>Time and Space Complexity</h2>
+
+            <div class="selection-complexity-grid">
+                <div class="selection-complexity-card">
+                    <h3>Best Case</h3>
+                    <p>O(n²)</p>
+                    <span>Even if the array is already sorted.</span>
+                </div>
+
+                <div class="selection-complexity-card">
+                    <h3>Average Case</h3>
+                    <p>O(n²)</p>
+                    <span>For a randomly arranged array.</span>
+                </div>
+
+                <div class="selection-complexity-card">
+                    <h3>Worst Case</h3>
+                    <p>O(n²)</p>
+                    <span>For reverse or unfavourable arrangements.</span>
+                </div>
+
+                <div class="selection-complexity-card">
+                    <h3>Space Complexity</h3>
+                    <p>O(1)</p>
+                    <span>Sorts the array in place using constant extra space.</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="selection-footer">
+        <p>© <span id="selection-year"></span> DSA Visualizer. Learn DSA visually.</p>
+    </footer>
+
+    <!-- Selection Sort JavaScript -->
+    <script src="selection_sort.js"></script>
+
+</body>
+</html>

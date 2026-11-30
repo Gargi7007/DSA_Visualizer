@@ -1,0 +1,229 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #1e293b;
+}
+
+.header {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.header h1 {
+    margin: 15px 0 8px;
+}
+
+.back-btn {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    border: 1px solid white;
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+
+.back-btn:hover {
+    background: white;
+    color: #172554;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.info-section,
+.visualizer,
+.traversal-section,
+.operations-info {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+h2 {
+    color: #172554;
+    margin-bottom: 18px;
+}
+
+.info-section p {
+    line-height: 1.7;
+}
+
+.visualizer {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 25px;
+}
+
+.input-group,
+.button-group,
+.traversal-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 18px 0;
+}
+
+input {
+    width: 180px;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+button {
+    padding: 11px 16px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#deleteBtn {
+    background: #dc2626;
+}
+
+#resetBtn {
+    background: #64748b;
+}
+
+#message {
+    background: #eff6ff;
+    color: #1d4ed8;
+    padding: 12px;
+    border-radius: 6px;
+    margin-top: 20px;
+    line-height: 1.5;
+}
+
+.tree-section {
+    min-width: 0;
+}
+
+#treeContainer {
+    width: 100%;
+    min-height: 350px;
+    overflow: auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.empty-message {
+    color: #94a3b8;
+}
+
+.traversal-section h2 {
+    margin-bottom: 15px;
+}
+
+.traversal-output {
+    background: #eff6ff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.traversal-output h3 {
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+#traversalResult {
+    color: #2563eb;
+    font-weight: bold;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.operations-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.operations-info h2 {
+    grid-column: 1 / -1;
+}
+
+.operation-card {
+    background: #eff6ff;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.operation-card h3 {
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
+.operation-card p {
+    line-height: 1.5;
+}
+
+/* Tree layout */
+
+.tree-svg {
+    display: block;
+    max-width: none;
+    overflow: visible;
+}
+
+.tree-svg line {
+    stroke: #94a3b8;
+    stroke-width: 2;
+}
+
+.tree-svg circle {
+    fill: #2563eb;
+    stroke: #172554;
+    stroke-width: 2;
+}
+
+.tree-svg circle.found {
+    fill: #059669;
+}
+
+.tree-svg text {
+    fill: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-anchor: middle;
+    dominant-baseline: central;
+}
+
+@media (max-width: 800px) {
+    .visualizer {
+        grid-template-columns: 1fr;
+    }
+
+    .operations-info {
+        grid-template-columns: 1fr;
+    }
+
+    .operations-info h2 {
+        grid-column: auto;
+    }
+}

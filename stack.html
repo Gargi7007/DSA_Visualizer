@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stack Visualizer | DSA Visualizer</title>
+    <link rel="stylesheet" href="stack.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="back-btn">← Back to Home</a>
+        <h1>Stack Visualizer</h1>
+        <p>Understand Stack Operations Through Visualization</p>
+    </header>
+
+    <main class="container">
+
+        <section class="info-section">
+            <h2>What is a Stack?</h2>
+            <p>
+                A Stack is a linear data structure that follows
+                the LIFO (Last In, First Out) principle.
+                The element inserted last is removed first.
+            </p>
+        </section>
+
+        <section class="visualizer">
+
+            <div class="controls">
+                <h2>Stack Operations</h2>
+
+                <div class="input-group">
+                    <input
+                        type="number"
+                        id="stackInput"
+                        placeholder="Enter a number"
+                    >
+                    <button id="pushBtn">Push</button>
+                </div>
+
+                <div class="button-group">
+                    <button id="popBtn">Pop</button>
+                    <button id="peekBtn">Peek</button>
+                    <button id="clearBtn">Clear Stack</button>
+                </div>
+
+                <p id="message">Enter a value and click Push.</p>
+
+                <p class="capacity">
+                    Stack Capacity: 8 Elements
+                </p>
+            </div>
+
+            <div class="stack-container">
+                <h2>Stack Visualization</h2>
+
+                <div id="stack">
+                    <div class="empty-message">
+                        Stack is Empty
+                    </div>
+                </div>
+
+                <p class="top-label">↑ TOP</p>
+            </div>
+
+        </section>
+
+        <section class="operations-info">
+            <h2>Stack Operations Explained</h2>
+
+            <div class="operation-card">
+                <h3>Push</h3>
+                <p>Adds a new element to the top of the stack.</p>
+            </div>
+
+            <div class="operation-card">
+                <h3>Pop</h3>
+                <p>Removes the top element from the stack.</p>
+            </div>
+
+            <div class="operation-card">
+                <h3>Peek</h3>
+                <p>Displays the top element without removing it.</p>
+            </div>
+
+            <div class="operation-card">
+                <h3>Is Empty</h3>
+                <p>Checks whether the stack contains any elements.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="stack.js"></script>
+</body>
+</html>

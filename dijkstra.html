@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dijkstra's Algorithm Visualizer</title>
+    <link rel="stylesheet" href="dijkstra.css">
+</head>
+<body>
+
+    <header>
+        <h1>Dijkstra's Algorithm Visualizer</h1>
+        <p>Find the shortest path between nodes</p>
+    </header>
+
+    <main class="container">
+
+        <section class="controls">
+            <label for="startNode">Starting Node:</label>
+            <select id="startNode">
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+            </select>
+
+            <button id="startBtn">Start</button>
+            <button id="nextBtn">Next Step</button>
+            <button id="resetBtn">Reset</button>
+        </section>
+
+        <section class="graph-section">
+            <h2>Graph Visualization</h2>
+
+            <svg id="graph" viewBox="0 0 600 400">
+
+                <!-- Edges -->
+                <line id="AB" x1="100" y1="180" x2="250" y2="70"/>
+                <line id="AD" x1="100" y1="180" x2="250" y2="300"/>
+                <line id="BC" x1="250" y1="70" x2="450" y2="120"/>
+                <line id="BD" x1="250" y1="70" x2="250" y2="300"/>
+                <line id="CD" x1="450" y1="120" x2="250" y2="300"/>
+                <line id="CE" x1="450" y1="120" x2="500" y2="300"/>
+                <line id="DE" x1="250" y1="300" x2="500" y2="300"/>
+
+                <!-- Edge Weights -->
+                <g class="weights">
+                    <text x="160" y="110">4</text>
+                    <text x="160" y="255">5</text>
+                    <text x="350" y="75">2</text>
+                    <text x="265" y="180">10</text>
+                    <text x="335" y="220">3</text>
+                    <text x="490" y="205">6</text>
+                    <text x="375" y="285">7</text>
+                </g>
+
+                <!-- Nodes -->
+                <g class="nodes">
+                    <circle id="node-A" cx="100" cy="180" r="25"/>
+                    <circle id="node-B" cx="250" cy="70" r="25"/>
+                    <circle id="node-C" cx="450" cy="120" r="25"/>
+                    <circle id="node-D" cx="250" cy="300" r="25"/>
+                    <circle id="node-E" cx="500" cy="300" r="25"/>
+
+                    <text x="100" y="185">A</text>
+                    <text x="250" y="75">B</text>
+                    <text x="450" y="125">C</text>
+                    <text x="250" y="305">D</text>
+                    <text x="500" y="305">E</text>
+                </g>
+
+            </svg>
+        </section>
+
+        <section class="distance-section">
+            <h2>Shortest Distances</h2>
+            <div id="distanceTable"></div>
+        </section>
+
+        <section class="status-section">
+            <h2>Algorithm Status</h2>
+            <p id="status">Click Start to begin the algorithm.</p>
+        </section>
+
+    </main>
+
+    <script src="dijkstra.js"></script>
+</body>
+</html>

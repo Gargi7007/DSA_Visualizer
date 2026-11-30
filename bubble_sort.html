@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bubble Sort Visualizer | DSA Visualizer</title>
+
+    <!-- Existing homepage CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Bubble Sort specific CSS -->
+    <link rel="stylesheet" href="bubble_sort.css">
+</head>
+
+<body class="bubble-page">
+
+    <!-- Page Navigation -->
+    <header class="bubble-header">
+
+        <nav class="bubble-navbar">
+
+            <a href="index.html" class="bubble-logo">
+                DSA<span>Visualizer</span>
+            </a>
+
+            <a href="index.html" class="back-link">
+                ← Back to Home
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main class="visualizer-container">
+
+        <!-- Page Heading -->
+        <section class="page-intro">
+
+            <span class="page-tag">SORTING ALGORITHM</span>
+
+            <h1>Bubble Sort Visualizer</h1>
+
+            <p>
+                Watch how Bubble Sort compares adjacent elements
+                and swaps them to arrange numbers in ascending order.
+                Learn one step at a time!
+            </p>
+
+        </section>
+
+
+        <!-- Algorithm Explanation -->
+        <section class="info-card">
+
+            <h2>How does Bubble Sort work?</h2>
+
+            <p>
+                Bubble Sort is a simple sorting algorithm that
+                repeatedly compares two adjacent elements.
+                If the first element is greater than the second,
+                they are swapped.
+            </p>
+
+            <p>
+                This process continues until all elements
+                are arranged in ascending order.
+            </p>
+
+        </section>
+
+
+        <!-- Input Section -->
+        <section class="control-card">
+
+            <h2>Customize Your Array</h2>
+
+            <label for="array-input">
+                Enter numbers separated by commas:
+            </label>
+
+            <div class="input-group">
+
+                <input
+                    type="text"
+                    id="array-input"
+                    placeholder="Example: 45, 12, 78, 23, 9"
+                    value="45, 12, 78, 23, 9"
+                    aria-describedby="input-error"
+                >
+
+                <button id="generate-btn" class="secondary-btn">
+                    Generate Array
+                </button>
+
+                <button id="random-btn" class="secondary-btn">
+                    🎲 Random Array
+                </button>
+
+            </div>
+
+            <p id="input-error" class="error-message" role="alert"></p>
+
+        </section>
+
+
+        <!-- Visualizer Section -->
+        <section class="visualizer-card">
+
+            <div class="visualizer-heading">
+
+                <h2>Array Visualization</h2>
+
+                <div class="legend">
+
+                    <span>
+                        <i class="legend-box normal"></i>
+                        Unsorted
+                    </span>
+
+                    <span>
+                        <i class="legend-box comparing"></i>
+                        Comparing
+                    </span>
+
+                    <span>
+                        <i class="legend-box sorted"></i>
+                        Sorted
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Array Bars -->
+            <div
+                id="array-container"
+                class="array-container"
+                aria-label="Array visualization"
+            ></div>
+
+
+            <!-- Status -->
+            <p id="status-message" class="status-message" aria-live="polite">
+                Ready to sort! Press Play or Next Step.
+            </p>
+
+
+            <!-- Sorting Controls -->
+            <div class="sorting-controls">
+
+                <button id="play-btn" class="primary-btn">
+                    ▶ Play
+                </button>
+
+                <button id="pause-btn" class="secondary-btn">
+                    ⏸ Pause
+                </button>
+
+                <button id="step-btn" class="secondary-btn">
+                    Next Step →
+                </button>
+
+                <button id="reset-btn" class="reset-btn">
+                    ↻ Reset
+                </button>
+
+            </div>
+
+
+            <!-- Statistics -->
+            <div class="statistics">
+
+                <div class="stat-box">
+                    <span>Current Pass</span>
+                    <strong id="pass-count">0</strong>
+                </div>
+
+                <div class="stat-box">
+                    <span>Comparisons</span>
+                    <strong id="comparison-count">0</strong>
+                </div>
+
+                <div class="stat-box">
+                    <span>Swaps</span>
+                    <strong id="swap-count">0</strong>
+                </div>
+
+            </div>
+
+
+            <!-- Final Sorted Array -->
+            <div class="result-box">
+
+                <h3>Sorted Array</h3>
+
+                <p id="sorted-array">
+                    Not sorted yet
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Complexity Information -->
+        <section class="complexity-card">
+
+            <h2>Algorithm Complexity</h2>
+
+            <div class="complexity-grid">
+
+                <div>
+                    <span>Best Case</span>
+                    <strong>O(n)</strong>
+                </div>
+
+                <div>
+                    <span>Average Case</span>
+                    <strong>O(n²)</strong>
+                </div>
+
+                <div>
+                    <span>Worst Case</span>
+                    <strong>O(n²)</strong>
+                </div>
+
+                <div>
+                    <span>Space Complexity</span>
+                    <strong>O(1)</strong>
+                </div>
+
+            </div>
+
+            <p>
+                Bubble Sort is an in-place sorting algorithm.
+                It uses constant extra space and is efficient
+                when the array is already sorted.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="bubble-footer">
+
+        <p>
+            © <span id="year"></span> DSA Visualizer.
+            Built for curious learners.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="bubble_sort.js"></script>
+
+</body>
+</html>

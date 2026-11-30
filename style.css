@@ -1,0 +1,386 @@
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f7ff;
+    color: #25233a;
+    line-height: 1.6;
+}
+
+
+/* Navigation Bar */
+
+header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1150px;
+    margin: auto;
+    padding: 18px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #6844c5;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #25233a;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #55516a;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #7954d8;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+
+/* Hero Section */
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #eee8ff,
+        #f8f7ff,
+        #e8efff
+    );
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.tagline {
+    color: #7954d8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 52px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #7954d8;
+}
+
+.hero-description {
+    color: #68647a;
+    font-size: 17px;
+    max-width: 620px;
+    margin: 0 auto 30px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background-color: #7954d8;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background-color: #5f3db5;
+    transform: translateY(-3px);
+}
+
+
+/* Algorithms Section */
+
+.algorithms {
+    padding: 75px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.section-heading > p:last-child {
+    color: #777286;
+}
+
+
+/* Algorithm Cards */
+
+
+/* Algorithm Cards Grid */
+
+.algorithm-container {
+    display: grid;
+
+    /* Automatically adjusts card columns */
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* Individual Algorithm Card */
+
+.algorithm-card {
+    background-color: white;
+    padding: 28px;
+
+    border-radius: 16px;
+    border: 1px solid #eeeaf8;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+
+    transition: 0.3s ease;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+/* Hover Effect */
+
+.algorithm-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 10px 25px rgba(90, 65, 150, 0.12);
+}
+
+
+/* Card Icon */
+
+.card-icon {
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+
+/* Category Labels */
+
+.category {
+    display: inline-block;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    padding: 5px 12px;
+    border-radius: 20px;
+
+    margin-bottom: 14px;
+}
+
+
+/* Sorting Category */
+
+.sorting {
+    background-color: #eee8ff;
+    color: #6844c5;
+}
+
+
+/* Data Structure Category */
+
+.data-structure {
+    background-color: #e4f0ff;
+    color: #3474bd;
+}
+
+
+/* Graph Algorithm Category */
+
+.graph-algorithm {
+    background-color: #e1f5ec;
+    color: #27845a;
+}
+
+
+/* Card Heading */
+
+.algorithm-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+
+/* Card Description */
+
+.algorithm-card p {
+    color: #777286;
+    font-size: 14px;
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+}
+
+
+/* Card Link */
+
+.card-link {
+    display: inline-block;
+
+    margin-top: auto;
+    padding-top: 15px;
+
+    color: #7954d8;
+    font-weight: bold;
+
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.card-link:hover {
+    color: #4f2eaa;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    .algorithm-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .algorithm-container {
+        grid-template-columns: 1fr;
+    }
+
+    .algorithm-card {
+        padding: 25px;
+    }
+
+}
+
+/* About Section */
+
+.about {
+    text-align: center;
+    padding: 65px 20px;
+    background-color: #eeeaff;
+}
+
+.about h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    color: #68647a;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #25233a;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+        padding-top: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 420px;
+    }
+
+    .algorithm-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+}

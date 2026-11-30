@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DSA Visualizer</title>
+
+    <!-- Linking CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                DSA<span>Visualizer</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#algorithms">Algorithms</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="tagline">LEARN • VISUALIZE • UNDERSTAND</p>
+
+                <h1>
+                    Understand Algorithms,
+                    <span>One Step at a Time.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Make Data Structures and Algorithms easier to understand.
+                    Explore interactive visualizations and learn how algorithms
+                    work, step by step.
+                </p>
+
+                <a href="#algorithms" class="primary-btn">
+                    Explore Algorithms →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Algorithms Section -->
+        
+<!-- Algorithms Section -->
+<section class="algorithms" id="algorithms">
+
+    <div class="section-heading">
+        <p class="tagline">START LEARNING</p>
+        <h2>Explore Algorithms</h2>
+        <p>
+            Discover data structures and algorithms
+            through simple visual learning.
+        </p>
+    </div>
+
+    <div class="algorithm-container">
+
+        <!-- Bubble Sort -->
+        <div class="algorithm-card">
+            <div class="card-icon">↕️</div>
+
+            <span class="category sorting">Sorting</span>
+
+            <h3>Bubble Sort</h3>
+
+            <p>
+                Learn how Bubble Sort compares adjacent
+                elements and swaps them to arrange
+                values in the correct order.
+            </p>
+
+            <a href="bubble_sort.html" class="card-link">
+    Explore Visualizer →
+</a>
+        </div>
+
+
+        <!-- Selection Sort -->
+        <div class="algorithm-card">
+            <div class="card-icon">🔃</div>
+
+            <span class="category sorting">Sorting</span>
+
+            <h3>Selection Sort</h3>
+
+            <p>
+                Understand how Selection Sort finds
+                the smallest element and places it
+                in its correct position.
+            </p>
+
+            <a href="selection_sort.html" class="card-link">
+                Explore Visualizer →
+            </a>
+        </div>
+
+
+        <!-- Stack -->
+        <div class="algorithm-card">
+            <div class="card-icon">📚</div>
+
+            <span class="category data-structure">
+                Data Structure
+            </span>
+
+            <h3>Stack</h3>
+
+            <p>
+                Explore how a Stack stores elements
+                using the Last In, First Out (LIFO)
+                principle.
+            </p>
+
+            <a href="stack.html" class="card-link">
+                Explore Visualizer →
+            </a>
+        </div>
+
+
+        <!-- Binary Search Tree -->
+        <div class="algorithm-card">
+            <div class="card-icon">🌳</div>
+
+            <span class="category data-structure">
+                Data Structure
+            </span>
+
+            <h3>Binary Search Tree</h3>
+
+            <p>
+                Discover how a Binary Search Tree
+                organizes data so smaller values
+                go left and larger values go right.
+            </p>
+
+            <a href="bst.html" class="card-link">
+                Explore Visualizer →
+            </a>
+        </div>
+
+
+        <!-- Dijkstra's Algorithm -->
+        <div class="algorithm-card">
+            <div class="card-icon">🗺️</div>
+
+            <span class="category graph-algorithm">
+                Graph Algorithm
+            </span>
+
+            <h3>Dijkstra's Algorithm</h3>
+
+            <p>
+                Learn how Dijkstra's Algorithm finds
+                the shortest path between nodes
+                in a weighted graph.
+            </p>
+
+            <a href="dijkstra.html" class="card-link">
+                Explore Visualizer →
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- About Section -->
+        <section class="about" id="about">
+
+            <h2>About DSA Visualizer</h2>
+
+            <p>
+                DSA Visualizer is a beginner-friendly learning platform
+                designed to make Data Structures and Algorithms easier
+                through simple explanations and visual representations.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © <span id="year"></span> DSA Visualizer.
+            Built for curious learners.
+        </p>
+    </footer>
+
+
+    <!-- Linking JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

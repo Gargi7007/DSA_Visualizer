@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Binary Search Tree | DSA Visualizer</title>
+
+    <link rel="stylesheet" href="bst.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="back-btn">← Back to Home</a>
+
+        <h1>Binary Search Tree Visualizer</h1>
+
+        <p>Understand BST Operations Through Visualization</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Introduction -->
+
+        <section class="info-section">
+            <h2>What is a Binary Search Tree?</h2>
+
+            <p>
+                A Binary Search Tree (BST) is a non-linear data structure
+                in which each node has at most two children.
+                The left child contains smaller values, while the
+                right child contains greater values than the parent node.
+            </p>
+        </section>
+
+
+        <!-- Controls -->
+
+        <section class="visualizer">
+
+            <div class="controls">
+
+                <h2>BST Operations</h2>
+
+                <div class="input-group">
+
+                    <input
+                        type="number"
+                        id="nodeInput"
+                        placeholder="Enter a value"
+                    >
+
+                    <button id="insertBtn">Insert</button>
+
+                </div>
+
+                <div class="button-group">
+
+                    <button id="searchBtn">Search</button>
+
+                    <button id="deleteBtn">Delete</button>
+
+                    <button id="resetBtn">Reset Tree</button>
+
+                </div>
+
+                <p id="message">
+                    Enter a value to start building your BST.
+                </p>
+
+            </div>
+
+
+            <!-- Tree Visualization -->
+
+            <div class="tree-section">
+
+                <h2>Tree Visualization</h2>
+
+                <div id="treeContainer">
+
+                    <p class="empty-message">
+                        Binary Search Tree is Empty
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Traversals -->
+
+        <section class="traversal-section">
+
+            <h2>Tree Traversals</h2>
+
+            <div class="traversal-buttons">
+
+                <button id="inorderBtn">Inorder</button>
+
+                <button id="preorderBtn">Preorder</button>
+
+                <button id="postorderBtn">Postorder</button>
+
+            </div>
+
+            <div class="traversal-output">
+
+                <h3>Traversal Result</h3>
+
+                <p id="traversalResult">
+                    Traversal output will appear here.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Explanation -->
+
+        <section class="operations-info">
+
+            <h2>BST Operations Explained</h2>
+
+            <div class="operation-card">
+                <h3>Insertion</h3>
+                <p>Adds a new node at its correct position.</p>
+            </div>
+
+            <div class="operation-card">
+                <h3>Searching</h3>
+                <p>Finds a node by comparing values.</p>
+            </div>
+
+            <div class="operation-card">
+                <h3>Deletion</h3>
+                <p>Removes a node while maintaining BST properties.</p>
+            </div>
+
+            <div class="operation-card">
+                <h3>Traversal</h3>
+                <p>Visits all nodes in a specific order.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="bst.js"></script>
+
+</body>
+</html>
